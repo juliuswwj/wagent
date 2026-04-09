@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
 	"github.com/google/uuid"
 )
 

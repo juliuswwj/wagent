@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/anthropics/wagent/internal/config"
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/config"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/google/uuid"
 	"golang.org/x/oauth2"

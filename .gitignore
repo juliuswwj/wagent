@@ -1,0 +1,12 @@
+# Build artifacts
+wagent-server
+server/server
+cli/wagent
+dist/
+
+# Config with secrets
+config-test.yaml
+*.db
+
+# OS
+.DS_Store

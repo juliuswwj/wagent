@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/anthropics/wagent/internal/config"
-	"github.com/anthropics/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/config"
+	"github.com/juliuswwj/wagent/internal/store"
 )
 
 // Service handles file operations with permission and path security.

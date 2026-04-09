@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/anthropics/wagent/internal/auth"
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/auth"
+	"github.com/juliuswwj/wagent/internal/model"
 	"github.com/google/uuid"
 	"nhooyr.io/websocket"
 	"nhooyr.io/websocket/wsjson"
@@ -127,7 +127,11 @@ func (h *Hub) unregister(c *Client) {
 // SendToUser sends a message to all connected clients of a user.
 func (h *Hub) SendToUser(userID string, msg *Message) {
 	h.mu.RLock()
-	clients := h.users[userID]
+	userClients := h.users[userID]
+	clients := make([]*Client, 0, len(userClients))
+	for _, c := range userClients {
+		clients = append(clients, c)
+	}
 	h.mu.RUnlock()
 	for _, c := range clients {
 		select {

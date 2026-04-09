@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
-	"github.com/anthropics/wagent/internal/ws"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/ws"
 	"github.com/redis/go-redis/v9"
 )
 

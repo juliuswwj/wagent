@@ -3,7 +3,7 @@ package agent
 import (
 	"fmt"
 
-	"github.com/anthropics/wagent/internal/config"
+	"github.com/juliuswwj/wagent/internal/config"
 )
 
 // LLMRegistry manages named LLM instances.
