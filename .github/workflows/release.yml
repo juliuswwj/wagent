@@ -116,7 +116,7 @@ jobs:
       - working-directory: client
         run: flutter pub get && flutter build web --release
       - name: Package web build
-        run: tar -czf dist/wagent-web.tar.gz -C client/build/web .
+        run: mkdir -p dist && tar -czf dist/wagent-web.tar.gz -C client/build/web .
       - uses: actions/upload-artifact@v4
         with:
           name: web-build
@@ -135,7 +135,7 @@ jobs:
       - working-directory: client
         run: flutter pub get && flutter build linux --release
       - name: Package linux build
-        run: tar -czf dist/wagent-linux-desktop.tar.gz -C client/build/linux/x64/release/bundle .
+        run: mkdir -p dist && tar -czf dist/wagent-linux-desktop.tar.gz -C client/build/linux/x64/release/bundle .
       - uses: actions/upload-artifact@v4
         with:
           name: linux-desktop
