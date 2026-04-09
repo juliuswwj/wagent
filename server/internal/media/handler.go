@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/anthropics/wagent/internal/auth"
-	"github.com/anthropics/wagent/internal/file"
+	"github.com/juliuswwj/wagent/internal/auth"
+	"github.com/juliuswwj/wagent/internal/file"
 )
 
 // Handler serves media files with HTTP Range request support.

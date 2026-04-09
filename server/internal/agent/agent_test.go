@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/anthropics/wagent/internal/mcp"
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/mcp"
+	"github.com/juliuswwj/wagent/internal/model"
 )
 
 // --- Mock LLM ---

@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/anthropics/wagent/internal/agent"
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
-	"github.com/anthropics/wagent/internal/ws"
+	"github.com/juliuswwj/wagent/internal/agent"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/ws"
 	"github.com/google/uuid"
 )
 

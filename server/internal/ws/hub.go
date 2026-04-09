@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/anthropics/wagent/internal/auth"
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/auth"
+	"github.com/juliuswwj/wagent/internal/model"
 	"github.com/google/uuid"
 	"nhooyr.io/websocket"
 	"nhooyr.io/websocket/wsjson"

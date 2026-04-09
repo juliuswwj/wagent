@@ -1,4 +1,4 @@
-module github.com/anthropics/wagent
+module github.com/juliuswwj/wagent
 
 go 1.22.2
 

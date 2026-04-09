@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/anthropics/wagent/internal/ws"
+	"github.com/juliuswwj/wagent/internal/ws"
 )
 
 // Handler processes file-type WebSocket messages.

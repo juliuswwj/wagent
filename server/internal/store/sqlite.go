@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/model"
 
 	_ "modernc.org/sqlite"
 )

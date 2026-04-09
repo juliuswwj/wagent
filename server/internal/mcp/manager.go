@@ -6,7 +6,7 @@ import (
 	"log"
 	"sync"
 
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/model"
 )
 
 // Manager manages multiple MCP client connections.

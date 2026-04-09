@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/anthropics/wagent/internal/config"
-	"github.com/anthropics/wagent/internal/auth"
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/config"
+	"github.com/juliuswwj/wagent/internal/auth"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
 	"nhooyr.io/websocket"
 	"nhooyr.io/websocket/wsjson"
 )

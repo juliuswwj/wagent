@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
 )
 
 func newTestService(t *testing.T) (*Service, *store.Store) {

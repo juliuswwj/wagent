@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/anthropics/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/model"
 )
 
 func newTestStore(t *testing.T) *Store {

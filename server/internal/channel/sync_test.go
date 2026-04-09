@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/anthropics/wagent/internal/auth"
-	"github.com/anthropics/wagent/internal/config"
-	"github.com/anthropics/wagent/internal/model"
-	"github.com/anthropics/wagent/internal/store"
-	"github.com/anthropics/wagent/internal/ws"
+	"github.com/juliuswwj/wagent/internal/auth"
+	"github.com/juliuswwj/wagent/internal/config"
+	"github.com/juliuswwj/wagent/internal/model"
+	"github.com/juliuswwj/wagent/internal/store"
+	"github.com/juliuswwj/wagent/internal/ws"
 )
 
 func TestSync_LocalBroadcast(t *testing.T) {
