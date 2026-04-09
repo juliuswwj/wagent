@@ -127,7 +127,11 @@ func (h *Hub) unregister(c *Client) {
 // SendToUser sends a message to all connected clients of a user.
 func (h *Hub) SendToUser(userID string, msg *Message) {
 	h.mu.RLock()
-	clients := h.users[userID]
+	userClients := h.users[userID]
+	clients := make([]*Client, 0, len(userClients))
+	for _, c := range userClients {
+		clients = append(clients, c)
+	}
 	h.mu.RUnlock()
 	for _, c := range clients {
 		select {
